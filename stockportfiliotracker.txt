@@ -1,0 +1,11 @@
+Project Name: Stock Portfolio Tracker
+
+Description:
+This is a simple Stock Portfolio Tracker developed using Python. It allows users to enter stock names and quantities, then calculates the total investment value.
+
+Concepts Used:
+
+dictionary
+input/output
+basic arithmetic
+file handling
